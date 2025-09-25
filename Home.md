@@ -3,13 +3,13 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  >abhishekkunjirgfx>
+  abhishekkunjirgfx
   <link rel="stylesheet" href="style.css" />
   <meta name="description" content="Portfolio of Your Name - Graphic Designer specializing in branding, logos, and UI/UX design." />
 </head>
 <body>
   <header>
-    <h1>Your Name</h1>
+    <h1>kunjirgfx</h1>
     <p>Graphic Designer | Logo, Branding, UI/UX</p>
   </header>
 
@@ -43,7 +43,7 @@
   </section>
 
   <footer>
-    <p>© 2025 Your Name</p>
+    <p>© 2025 kunjirgfx</p>
   </footer>
 </body>
 </html>
